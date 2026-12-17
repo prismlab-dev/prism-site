@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <defs><linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="240" y2="0"><stop offset="0" stop-color="#ff5e6c"/><stop offset=".2" stop-color="#ff9f43"/><stop offset=".4" stop-color="#f5d547"/><stop offset=".6" stop-color="#4fd1c5"/><stop offset=".8" stop-color="#4f8dff"/><stop offset="1" stop-color="#9b8cff"/></linearGradient></defs>
+  <polygon points="0,200 120,0 120,136 82,200" fill="#111114"/>
+  <polygon points="120,0 240,200 158,200 120,136" fill="url(#spectrum)"/>
+</svg>

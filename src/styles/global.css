@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Tokens do canvas Doop (Prism). Claro é o padrão; `.dark` escurece uma subárvore. */
+@theme {
+  --color-ground: #fbfbfc;
+  --color-surface: #ffffff;
+  --color-line: #e3e3ea;
+  --color-ink: #111114;
+  --color-muted: #5d5d6b;
+
+  --color-spectrum-1: #ff5e6c;
+  --color-spectrum-2: #ff9f43;
+  --color-spectrum-3: #f5d547;
+  --color-spectrum-4: #4fd1c5;
+  --color-spectrum-5: #4f8dff;
+  --color-spectrum-6: #9b8cff;
+
+  --font-display: "Instrument Sans", "Geist", sans-serif;
+  --font-body: "Geist", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --radius-sm: 10px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.dark {
+  --color-ground: #0e0e10;
+  --color-surface: #16161a;
+  --color-line: #26262d;
+  --color-ink: #f4f4f6;
+  --color-muted: #9a9aa6;
+}
+
+:root {
+  --spectrum: linear-gradient(
+    90deg,
+    var(--color-spectrum-1),
+    var(--color-spectrum-2),
+    var(--color-spectrum-3),
+    var(--color-spectrum-4),
+    var(--color-spectrum-5),
+    var(--color-spectrum-6)
+  );
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+/* Seções escuras: o `.dark` troca os tokens, estas duas linhas aplicam. */
+.dark {
+  background: var(--color-ground);
+  color: var(--color-ink);
+}
+
